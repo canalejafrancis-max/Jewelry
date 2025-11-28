@@ -1,0 +1,43 @@
+body {
+  background-color: #757575;
+  color: black;
+}
+
+.uniform-logo {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  margin: 10px auto;
+  display: block;
+}
+
+.school-card {
+  background-color: #8699a6;
+  border-radius: 10px;
+  margin: 15px;
+  padding: 15px;
+  width: 200px;
+}
+
+.popup-body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f2f2f2;
+  font-family: Arial, sans-serif;
+}
+
+.popup-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 300px;
+}
+
+.popup-box h2 {
+  margin-bottom: 10px;
+}
